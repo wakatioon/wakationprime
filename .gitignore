@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+venv/
+ENV/
+.env
+
+# Data files
+data/videos/*.mp4
+data/audio/*.mp3
+*.mp4
+*.mp3
+*.wav
+
+# Temp
+*.tmp
+*.log
+.DS_Store
+
+# Keep structure
+data/videos/*
+!data/videos/.gitkeep
+data/audio/*
+!data/audio/.gitkeep
+data/stories/*
+!data/stories/.gitkeep
+data/scripts/*
+!data/scripts/.gitkeep
